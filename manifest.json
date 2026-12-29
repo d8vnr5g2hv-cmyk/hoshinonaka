@@ -1,0 +1,21 @@
+{
+  "name": "hoshinonaka",
+  "short_name": "hoshinonaka",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf6fd",
+  "theme_color": "#eaf6fd",
+  "icons": [
+    {
+      "src": "icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
